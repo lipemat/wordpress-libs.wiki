@@ -13,3 +13,4 @@ This has been completely re-imagined to remove the 4 levels of abstracts and com
 Some Util classes have been moved to more appropriate namespaces and/or been refactored. This solves the long term issue with `Util` becoming a dumping namespace.
 1. `Lipe\Lib\Util\CSS_Modules` has been moved to `Lipe\Lib\Theme\CSS_Modules`.
 2. `Lipe\Lib\Util\Class_Names` has been moved to `Lipe\Lib\Theme\Class_Names`.
+3. `Lipe\Lib\Util\Api` has been moved to `Lipe\Lib\Api\Api`
