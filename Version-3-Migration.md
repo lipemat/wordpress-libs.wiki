@@ -8,9 +8,9 @@ If you plan to stay on V2 due to PHP version or WP version limitations, you'll l
 
 ## New WP core minimum version
 
-Version 5.5.0 or WordPress Core is now required.
+Version 5.5.0+ of WordPress Core is now required.
 
 ## New PHP minimum version
 
-Version 7.3 of PHP is now required.
+Version 7.3+ of PHP is now required.
 
