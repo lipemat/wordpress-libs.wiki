@@ -4,7 +4,7 @@ The majority of the changes are the removal of previously deprecated classes and
 
 Any items deprecated in `2.24.0` will no longer exist in V3 so if you still need something, you must copy it into your own code before updating.
 
-If you plan to stay on V2 due to PHP version or WP version limitations, you'll likely want to lock your project to `^2.23.2`.
+If you plan to stay on V2 due to PHP version or WP version limitations, you'll likely want to lock your project to `^2.24.2`.
 
 ## New WP core minimum version
 
