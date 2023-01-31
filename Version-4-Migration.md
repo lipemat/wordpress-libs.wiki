@@ -26,6 +26,9 @@ All the `array_` prefix methods were deprecated back in version 3.6.0. They have
 6. `array_flatten_assoc`
 You will find corresponding methods with the same name just not the `array_` prefix.
 
+### Autoloader modernization
+The `Util\Autoloader` class has been modernized and simplified. The `add` API remains the same but if you are doing something complex or custom with the Autoloader class, you'll likely need to modernize your usage as well.
+
 ### Image Resize
 The `get_image_from_content` and `image_scan` argument for the `Util\Image_Resize` class has been removed with no alternative.
 
