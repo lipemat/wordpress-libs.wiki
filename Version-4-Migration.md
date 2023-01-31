@@ -9,3 +9,29 @@ For existing fields using the object terms system call `store_user_terms_in_meta
 
 ### Styles Class
 The `Theme\Styles` class has been completely removed in favor of using the `Theme\Resources` class.
+
+### Arrays deprecated methods removed
+All the `array_` prefix methods were deprecated back in version 3.6.0. They have now been removed from the `Util\Array` class.
+1. `array_map_recursive`
+2. `array_chunk_to_associative`
+3. `array_merge_recursive`
+4. `array_map_assoc`
+5. `array_recursive_unset`
+6. `array_flatten_assoc`
+You will find corresponding methods with the same name just not the `array_` prefix.
+
+### Image Resize
+The `get_image_from_content` and `image_scan` argument for the `Util\Image_Resize` class has been removed with no alternative.
+
+### Query_Vars class removed
+The `Rest_Api\Query_Vars` class has been removed with no alternative.
+
+### Pagination class removed
+The `Theme\Pagination` class has been removed with no alternative.
+
+
+
+
+
+
+
