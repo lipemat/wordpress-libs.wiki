@@ -2,6 +2,9 @@
 
 Changes should be covered using the `doing_it_wrong` or `deprecated` mechanisms built into WP core. Be sure to update to the latest V3 version first with `WP_DEBUG` on and fix any notices. 
 
+### PHP Version Requirement
+PHP 7.4+ is now required to use this library.
+
 ### User Term Fields
 By default CMB2 stores the values for taxonomy based user fields via `set_object_terms`. While this works in many cases, it has a potential to conflict with the posts table thus reducing database reliability. Going forward, any taxonomy fields registered for users will by default use the user meta API to handle data. 
 
