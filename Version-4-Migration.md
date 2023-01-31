@@ -7,3 +7,5 @@ By default CMB2 stores the values for taxonomy based user fields via `set_object
 
 For existing fields using the object terms system call `store_user_terms_in_meta( false )` when registering the fields.
 
+### Styles Class
+The `Theme\Styles` class has been completely removed in favor of using the `Theme\Resources` class.
