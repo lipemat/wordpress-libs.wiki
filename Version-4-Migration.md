@@ -29,6 +29,11 @@ You will find corresponding methods with the same name just not the `array_` pre
 ### Autoloader modernization
 The `Util\Autoloader` class has been modernized and simplified. The `add` API remains the same but if you are doing something complex or custom with the Autoloader class, you'll likely need to modernize your usage as well.
 
+### Custom_Post_Type class updated
+Some properties have changed types to match modern versions of WordPress `register_post_type`. 
+
+`strict_type` are enabled so errors should be obvious and simple to fix.
+
 ### Image Resize
 The `get_image_from_content` and `image_scan` argument for the `Util\Image_Resize` class has been removed with no alternative.
 
