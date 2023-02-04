@@ -34,6 +34,11 @@ Some properties have changed types to match modern versions of WordPress `regist
 
 `strict_type` are enabled so errors should be obvious and simple to fix.
 
+### CMB@ classes updated
+Some properties have been remove or made `protected` in favor of using the available methods.
+
+If you receive a fatal error for trying to access a `protected` property, switch to the same named method.
+
 ### Image Resize
 The `get_image_from_content` and `image_scan` argument for the `Util\Image_Resize` class has been removed with no alternative.
 
