@@ -39,6 +39,9 @@ Some properties have been remove or made `protected` in favor of using the avail
 
 If you receive a fatal error for trying to access a `protected` property, switch to the same named method.
 
+### Hook Changes
+- The name of `lipe/lib/util/cache/flush` hook was fixed. If you were using the old `lipe/lipe/util/cache/flush`, you'll need to update it.
+
 ### Image Resize
 The `get_image_from_content` and `image_scan` argument for the `Util\Image_Resize` class has been removed with no alternative.
 
