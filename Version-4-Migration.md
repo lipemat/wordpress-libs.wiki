@@ -39,6 +39,9 @@ Some properties have been remove or made `protected` in favor of using the avail
 
 If you receive a fatal error for trying to access a `protected` property, switch to the same named method.
 
+### Repo and Translate_Abstract constants renamed
+All previous constants for for data types have been prepended with `TYPE_`. This allows more reliable PHPStan scans.
+
 ### Hook Changes
 - The name of `lipe/lib/util/cache/flush` hook was fixed. If you were using the old `lipe/lipe/util/cache/flush`, you'll need to update it.
 
