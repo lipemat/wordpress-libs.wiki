@@ -54,8 +54,11 @@ The `Rest_Api\Query_Vars` class has been removed with no alternative.
 ### Pagination class removed
 The `Theme\Pagination` class has been removed with no alternative.
 
+### Custom_Post_Type_Extended class removed
+The `Post_Type\Custom_Post_Type_Extended` class has been removed with no alternative.
 
-
+### Taxonomy_Extended class removed
+The `Taxonomy\Taxonomy_Extended` class has been removed with no alternative.
 
 
 
