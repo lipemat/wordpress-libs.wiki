@@ -9,7 +9,11 @@ The majority of changes have called out using `_deprecated` functions and phpdoc
 
 It may be wise to leave the project running version 4.10.0 for a little while to make sure no deprecations where missed.
 
-## No Longer Available Classes With No Alternative
+## Table of Contents
+- [\Lipe\Lib\Schema\Db](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
+- [Classes No Longer Available With No Alternative](#no-longer-available-classes-with-no-alternativen)
+
+## Classes Removed With No Alternative
 Some classes have been removed entirely with not alternative available. To continue to use these classes, you'll want to copy them into your project.
 
 1. `\Lipe\Lib\Util\Image_Resize`
@@ -43,8 +47,15 @@ The `Custom_Column` class uses composition so you may create a method in your ow
  */
 public function get_branch( array $wheres, ?int $count = null ): array {
      global $wpdb;
-     $query = Custom_Table::factory( $this )->get_select_query( ['branch'], $wheres, $count );
+     $query = $this->db()->get_select_query( ['branch'], $wheres, $count );
      return $wpdb->get_col( $query, 'ARRAY_A' );
+}
+
+/**
+ * @phpstan-return Custom_Table<COLUMNS, FORMATS, PARTIALS>
+ */
+private function db(): Custom_Table {
+   return Custom_Table::factory( $this );
 }
 ```
 
