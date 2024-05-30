@@ -21,7 +21,7 @@ The Db class has been converted from abstract to composition. The general loosen
 
 For most accurate refactoring, pass the available generics and let PHPStan be your guide. The new `Custom_Table` class supports full static analysis, so phpstan reports will help tremendously. 
 
-- Tables not require the `\Lipe\Lib\Db\Table` interface.
+- Tables now require the `\Lipe\Lib\Db\Table` interface.
 - Class constants are no longer honored.
 - 3 new generics have been introduced.
    1. `FORMATS` used for both the interface and `Custom_Table` class.
