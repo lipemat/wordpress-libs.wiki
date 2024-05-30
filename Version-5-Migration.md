@@ -10,8 +10,9 @@ The majority of changes have called out using `_deprecated` functions and phpdoc
 It may be wise to leave the project running version 4.10.0 for a little while to make sure no deprecations where missed.
 
 ## Table of Contents
+- [Classes Removed With No Alternative](#classes-removed-with-no-alternative)
 - [\Lipe\Lib\Schema\Db](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
-- [Classes No Longer Available With No Alternative](#no-longer-available-classes-with-no-alternativen)
+
 
 ## Classes Removed With No Alternative
 Some classes have been removed entirely with not alternative available. To continue to use these classes, you'll want to copy them into your project.
@@ -35,6 +36,8 @@ For most accurate refactoring, pass the available generics and let PHPStan be yo
 - `get_*` methods now return a single type of result instead of changing via `$count` and `$columns`.
 - The `$where` parameter now only accepts an `array`.
 - The result of `get_*` methods is not an associative array instead of an object or array of objects.
+- `create_table` is no longer called automatically and must be managed within your project.
+- Returned values from `get_*` are now formatted to match the result of the `get_column_formats` formats instead of `string` for everything.
 
 ### To return a single column from the database
 
