@@ -1,0 +1,57 @@
+Version 5 is a major release with many breaking changes. This guide to show you how to migrate your project from version 4 to version 5 with minimal issues.
+
+## Getting Started
+The majority of changes have called out using `_deprecated` functions and phpdocs in version 4.10.0 of the library. It is recommended to follow this procedure before updating to version 5.
+1. Update to version 4.10.0
+2. Enable `WP_DEBUG`.
+3. Return `true` on the `deprecated_class_trigger_error` filter (_if applicable_).
+4. Run through your normal unit/regression testing and follow any prompts from the `_deprecated` system.
+
+It may be wise to leave the project running version 4.10.0 for a little while to make sure no deprecations where missed.
+
+## No Longer Available Classes With No Alternative
+Some classes have been removed entirely with not alternative available. To continue to use these classes, you'll want to copy them into your project.
+
+1. `\Lipe\Lib\Util\Image_Resize`
+2. ...
+
+
+## `\Lipe\Lib\Schema\Db` Class Has Been Refactored To `\Lipe\Lib\Db\Custom_Table`
+The Db class has been converted from abstract to composition. The general looseness of the class has been converted to strict, _static analyzable_ values. For projects verbosely using this class is may be easier to copy the class from version 4.9.* into your project as a refactor will be intensive.
+
+For most accurate refactoring, pass the available generics and let PHPStan be your guide. The new `Custom_Table` class supports full static analysis, so phpstan reports will help tremendously. 
+
+- Tables not require the `\Lipe\Lib\Db\Table` interface.
+- Class constants are no longer honored.
+- 3 new generics have been introduced.
+   1. `FORMATS` used for both the interface and `Custom_Table` class.
+   2. `COLUMNS` mimic what the `COLUMNS` class constant used to be.
+   3. `PARTIALS` can by `\Partial<COLUMNS>`. Required due to limitations with phpstan and utility types.
+- The `$columns` parameter is no longer available in any methods except `get_select_query`.
+- `get_*` methods now return a single type of result instead of changing via `$count` and `$columns`.
+- The `$where` parameter now only accepts an `array`.
+- The result of `get_*` methods is not an associative array instead of an object or array of objects.
+
+### To return a single column from the database
+
+The `Custom_Column` class uses composition so you may create a method in your own class to return a custom column. Here is an example method which returns a single column from results and remains static analyzable. 
+
+```php
+/**
+ * @phpstan-param PARTIALS $wheres
+ * @return string[]
+ */
+public function get_branch( array $wheres, ?int $count = null ): array {
+     global $wpdb;
+     $query = Custom_Table::factory( $this )->get_select_query( ['branch'], $wheres, $count );
+     return $wpdb->get_col( $query, 'ARRAY_A' );
+}
+```
+
+
+
+
+
+
+
+
