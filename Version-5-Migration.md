@@ -20,6 +20,10 @@ Some classes have been removed entirely with not alternative available. To conti
 1. `\Lipe\Lib\Util\Image_Resize`
 2. ...
 
+## Schema Namespace Is No More
+The `\Lipe\Lib\Schema` namespace contained classes which were a throwback to a time before PHP provided the necessary tools to implement strict composition and type validation. Even the name "Schema" is confusing because since it was created JSON schema has become the standard when using the "Schema" terminology. 
+
+Each class in this namespace as been removed with a similar class using the a composition pattern has taken its place. If you are heavily using a class from "Schema" it may be easier to move the class from version 4.9.0 into your project. Otherwise the `@deprecated` or `_deprecated_class` will point you to the new class.
 
 ## `\Lipe\Lib\Schema\Db` Class Has Been Refactored To `\Lipe\Lib\Db\Custom_Table`
 The Db class has been converted from abstract to composition. The general looseness of the class has been converted to strict, _static analyzable_ values. For projects verbosely using this class is may be easier to copy the class from version 4.9.* into your project as a refactor will be intensive.
