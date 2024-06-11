@@ -33,6 +33,11 @@ Some classes have been refactored into composition instead of inheritance. Using
 2. `\Lipe\Lib\Schema\Meta_Box` -> Use `\Lipe\Lib\Meta\Meta_Box`
 3. `\Lipe\Lib\Schema\Post_List_Column` -> Use `\Lipe\Lib\Post_Type\Post_List_Column`
 4. `\Lipe\Lib\Schema\Settings` -> Use `\Lipe\Lib\Settings\Settings_Page`
+5. `\Lipe\Lib\Cron\Cron_Abstract` -> Use `\Lipe\Lib\Cron\Runner`
+6. `\Lipe\Lib\Query\Args_Abstract` => Use `\Lipe\Lib\Query\Args_Trait`
+7. `\Lipe\Lib\Query\Clause\Clause_Abstract` -> Use `\Lipe\Lib\Query\Clause\Clause_Trait`
+8. `\Lipe\Lib\Meta\Translate_Abstract` -> Use `\Lipe\Lib\Meta\Translate_Abstract`
+
 
 
 ## Methods Removed With Alternative
