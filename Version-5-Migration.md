@@ -2,7 +2,7 @@ Version 5 is a major release with many breaking changes. This guide to show you 
 
 ## Getting Started
 The majority of changes have called out using `_deprecated` functions and phpdocs in version 4.10.0 of the library. It is recommended to follow this procedure before updating to version 5.
-1. Update to version 4.10.0
+1. Update to version 4.10.*
 2. Enable `WP_DEBUG`.
 3. Return `true` on the `deprecated_class_trigger_error` filter (_if applicable_).
 4. Run through your normal unit/regression testing and follow any prompts from the `_deprecated` system.
