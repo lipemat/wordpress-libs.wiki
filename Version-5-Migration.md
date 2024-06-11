@@ -12,6 +12,7 @@ It may be wise to leave the project running version 4.10.0 for a little while to
 ## Table of Contents
 - [New Requirements](#new-requirements)
 - [Classes Removed With No Alternative](#classes-removed-with-no-alternative)
+- [Classes Removed With Alternative](#classes-removed-with-alternative)
 - [Methods Removed With Alternatives](#methods-removed-with-alternative)
 - [\Lipe\Lib\Schema\Db](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
 
@@ -24,6 +25,15 @@ Some classes have been removed entirely with no alternative available. To contin
 
 1. `\Lipe\Lib\Util\Image_Resize`
 2. ...
+
+## Classes Remove With Alternative
+Some classes have been refactored into composition instead of inheritance. Using the new version will require some refactoring but the majority of the original functionality has been maintained. 
+
+1. `\Lipe\Lib\Schema\Db` -> Use `\Lipe\Lib\Db\Custom_Table` [See](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
+2. `\Lipe\Lib\Schema\Meta_Box` -> Use `\Lipe\Lib\Meta\Meta_Box`
+3. `\Lipe\Lib\Schema\Post_List_Column` -> Use `\Lipe\Lib\Post_Type\Post_List_Column`
+4. `\Lipe\Lib\Schema\Settings` -> Use `\Lipe\Lib\Settings\Settings_Page`
+
 
 ## Methods Removed With Alternative
 Some methods have been removed with an alternative avaiable.
