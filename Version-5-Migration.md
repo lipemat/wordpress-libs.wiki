@@ -12,6 +12,7 @@ It may be wise to leave the project running version 4.10.0 for a little while to
 ## Table of Contents
 - [New Requirements](#new-requirements)
 - [Classes Removed With No Alternative](#classes-removed-with-no-alternative)
+- [Methods Removed With Alternatives](#methods-removed-with-alternative)
 - [\Lipe\Lib\Schema\Db](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
 
 ## New Requirements
@@ -19,10 +20,15 @@ It may be wise to leave the project running version 4.10.0 for a little while to
 - PHP version 8.1+ is now required. Version 4.10.0 introduced this requirement so if you followed [Getting Started](#getting-started) you are already on PHP 8.1.
 
 ## Classes Removed With No Alternative
-Some classes have been removed entirely with not alternative available. To continue to use these classes, you'll want to copy them into your project.
+Some classes have been removed entirely with no alternative available. To continue to use these classes, you'll want to copy them into your project.
 
 1. `\Lipe\Lib\Util\Image_Resize`
 2. ...
+
+## Methods Removed With Alternative
+Some methods have been removed with an alternative avaiable.
+1. `\Lipe\Lib\Theme\Resources::defer_javascript` -> Use `wp_script_add_data( $handle, 'strategy', 'defer' );`
+2. `\Lipe\Lib\Theme\Resources::async_javascript` -> Use `wp_script_add_data( $handle, 'strategy', 'async' );`
 
 ## Schema Namespace Is No More
 The `\Lipe\Lib\Schema` namespace contained classes which were a throwback to a time before PHP provided the necessary tools to implement strict composition and type validation. Even the name "Schema" is confusing because since it was created JSON schema has become the standard when using the "Schema" terminology. 
