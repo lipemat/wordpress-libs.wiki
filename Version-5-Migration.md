@@ -10,9 +10,13 @@ The majority of changes have called out using `_deprecated` functions and phpdoc
 It may be wise to leave the project running version 4.10.0 for a little while to make sure no deprecations where missed.
 
 ## Table of Contents
+- [New Requirements](#new-requirements)
 - [Classes Removed With No Alternative](#classes-removed-with-no-alternative)
 - [\Lipe\Lib\Schema\Db](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
 
+## New Requirements
+- WP Core version 6.3+ is now required.
+- PHP version 8.1+ is now required. Version 4.10.0 introduced this requirement so if you followed [Getting Started](#getting-started) you are already on PHP 8.1.
 
 ## Classes Removed With No Alternative
 Some classes have been removed entirely with not alternative available. To continue to use these classes, you'll want to copy them into your project.
