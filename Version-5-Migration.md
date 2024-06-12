@@ -15,6 +15,7 @@ It may be wise to leave the project running version 4.10.* for a little while to
 - [New Requirements](#new-requirements)
 - [Classes Removed With No Alternative](#classes-removed-with-no-alternative)
 - [Classes Removed With Alternative](#classes-removed-with-alternative)
+- [Classes With Changed Signature](#classes-with-changed-signature)
 - [Methods Removed With Alternatives](#methods-removed-with-alternative)
 - [\Lipe\Lib\Schema\Db](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
 
@@ -40,6 +41,12 @@ Some classes have been refactored into composition instead of inheritance. Using
 7. `\Lipe\Lib\Query\Clause\Clause_Abstract` -> Use `\Lipe\Lib\Query\Clause\Clause_Trait`
 8. `\Lipe\Lib\Meta\Translate_Abstract` -> Use `\Lipe\Lib\Meta\Translate_Abstract`
 
+
+## Classes With Changed Signature
+Some classes remain but have slightly to massively changed signatures. Existing code may be affected by the changes. This only applies to classes which are accessed directly. You may see some PHP fatal errors related to these classes which should be easy to locate and mitigate. The best approach to migrating is to use PHPStan to detect missing properties or methods and look for similar elements on the same class. 
+
+1. `\Lipe\Lib\Taxonomy\Taxonomy`
+2. `\Lipe\Lib\Post_Type\Custom_Post_Type`
 
 
 ## Methods Removed With Alternative
