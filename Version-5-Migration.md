@@ -47,6 +47,7 @@ Some classes remain but have slightly to massively changed signatures. Existing 
 
 1. `\Lipe\Lib\Taxonomy\Taxonomy`
 2. `\Lipe\Lib\Post_Type\Custom_Post_Type`
+3. `\Lipe\Lib\CMB2\Group`
 
 
 ## Methods Removed With Alternative
