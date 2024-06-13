@@ -49,6 +49,7 @@ Some classes remain but have slightly to massively changed signatures. Existing 
 2. `\Lipe\Lib\Post_Type\Custom_Post_Type`
 3. `\Lipe\Lib\CMB2\Group`
 4. `\Lipe\Lib\Api\Route`
+5. `\Lipe\Lib\Query\Args_Interface`
 
 
 ## Methods Removed With Alternative
