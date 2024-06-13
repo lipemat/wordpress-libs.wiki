@@ -27,7 +27,6 @@ It may be wise to leave the project running version 4.10.* for a little while to
 Some classes have been removed entirely with no alternative available. To continue to use these classes, you'll want to copy them into your project.
 
 1. `\Lipe\Lib\Util\Image_Resize`
-2. ...
 
 ## Classes Remove With Alternative
 Some classes have been refactored into composition instead of inheritance. Using the new version will require some refactoring but the majority of the original functionality has been maintained. 
