@@ -40,6 +40,7 @@ Some classes have been refactored into composition instead of inheritance. Using
 7. `\Lipe\Lib\Query\Clause\Clause_Abstract` -> Use `\Lipe\Lib\Query\Clause\Clause_Trait`
 8. `\Lipe\Lib\Meta\Translate_Abstract` -> Use `\Lipe\Lib\Meta\Translate_Abstract`
 9. `\Lipe\Lib\Query\Update_Post' -> Use `\Lipe\Lib\Post_Type\Wp_Insert_Post`
+10. `\Lipe\Lib\Query\Args` -> Use `\Lipe\Lib\Query\Query_Args`
 
 
 ## Classes With Changed Signature
