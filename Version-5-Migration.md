@@ -70,7 +70,7 @@ For most accurate refactoring, pass the available generics and let PHPStan be yo
 
 - Tables now require the `\Lipe\Lib\Db\Table` interface.
 - Class constants are no longer honored.
-- 3 new generics have been introduced.
+- 3 new generics have been introduced on the Table interface.
    1. `FORMATS` used for both the interface and `Custom_Table` class.
    2. `COLUMNS` mimic what the `COLUMNS` class constant used to be.
    3. `PARTIALS` can by `\Partial<COLUMNS>`. Required due to limitations with phpstan and utility types.
@@ -83,24 +83,43 @@ For most accurate refactoring, pass the available generics and let PHPStan be yo
 
 ### To return a single column from the database
 
-The `Custom_Column` class uses composition so you may create a method in your own class to return a custom column. Here is an example method which returns a single column from results and remains static analyzable. 
+The `Custom_Table` class uses composition so you may create a method in your own class to return a custom column. Here is an example method which returns a single column from results and remains static analyzable. 
 
 ```php
 /**
- * @phpstan-param PARTIALS $wheres
- * @return string[]
+ * @phpstan-type COLUMNS array{
+ *     ID: int,
+ *     ip: string,
+ *     count: int,
+ *     date: string
+ * }
+ * @phpstan-type FORMATS array{
+ *     ID: "%d",
+ *     ip: "%s",
+ *     count: "%d",
+ *     date: "%s"
+ * }
+ *
+ * @implements Table<FORMATS, COLUMNS, \Partial<COLUMNS>>
  */
-public function get_branch( array $wheres, ?int $count = null ): array {
-     global $wpdb;
-     $query = $this->db()->get_select_query( ['branch'], $wheres, $count );
-     return $wpdb->get_col( $query, 'ARRAY_A' );
-}
+class Db implements Table {
+	/**
+	 * @phpstan-param \Partial<COLUMNS> $wheres
+	 * @return string[]
+	 */
+	public function get_branch( array $wheres, ?int $count = null ): array {
+		global $wpdb;
+		$query = $this->db()->get_select_query( [ 'branch' ], $wheres, $count );
+		return $wpdb->get_col( $query, 'ARRAY_A' );
+	}
 
-/**
- * @phpstan-return Custom_Table<COLUMNS, FORMATS, PARTIALS>
- */
-private function db(): Custom_Table {
-   return Custom_Table::factory( $this );
+
+	/**
+	 * @phpstan-return Custom_Table<Db>
+	 */
+	private function db(): Custom_Table {
+		return Custom_Table::factory( $this );
+	}
 }
 ```
 
