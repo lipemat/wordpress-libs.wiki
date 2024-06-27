@@ -28,7 +28,7 @@ Some classes have been removed entirely with no alternative available. To contin
 
 1. `\Lipe\Lib\Util\Image_Resize`
 
-## Classes Remove With Alternative
+## Classes Removed With Alternative
 Some classes have been refactored into composition instead of inheritance. Using the new version will require some refactoring but the majority of the original functionality has been maintained. 
 
 1. `\Lipe\Lib\Schema\Db` -> Use `\Lipe\Lib\Db\Custom_Table` [See](#lipelibschemadb-class-has-been-refactored-to-lipelibdbcustom_table)
@@ -50,7 +50,8 @@ Some classes remain but have slightly to massively changed signatures. Existing 
 2. `\Lipe\Lib\Post_Type\Custom_Post_Type`
 3. `\Lipe\Lib\CMB2\Group`
 4. `\Lipe\Lib\Api\Route`
-5. `\Lipe\Lib\Query\Args_Interface`
+5. `\Lipe\Lib\Api\Zip`
+6. `\Lipe\Lib\Query\Args_Interface`
 
 
 ## Methods Removed With Alternative
