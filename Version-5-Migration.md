@@ -52,6 +52,8 @@ Some classes remain but have slightly to massively changed signatures. Existing 
 4. `\Lipe\Lib\Api\Route`
 5. `\Lipe\Lib\Api\Zip`
 6. `\Lipe\Lib\Query\Args_Interface`
+7. `\Lipe\Lib\CMB2\Field`
+8. `\Lipe\Lib\CMB2\Group`
 
 
 ## Methods Removed With Alternative
