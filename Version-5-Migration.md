@@ -1,4 +1,6 @@
-Version 5 is a major release with many breaking changes. This guide to show you how to migrate your project from version 4 to version 5 with minimal issues.
+Version 5 is a major release with many breaking changes. This guide to show you how to migrate your project from version 4 to version 5.
+
+> Honestly, version 5 is a huge change. It may be easier to leave existing projects on version 4.9 unless you've got time on your hands.
 
 ## Getting Started
 The majority of changes have called out using `_deprecated` functions and phpdocs in version 4.10.0 of the library. It is recommended to follow this procedure before updating to version 5.
