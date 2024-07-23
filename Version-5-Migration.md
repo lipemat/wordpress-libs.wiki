@@ -38,8 +38,8 @@ Some classes have been refactored into composition instead of inheritance. Using
 3. `\Lipe\Lib\Schema\Post_List_Column` -> Use `\Lipe\Lib\Post_Type\Post_List_Column`
 4. `\Lipe\Lib\Schema\Settings` -> Use `\Lipe\Lib\Settings\Settings_Page`
 5. `\Lipe\Lib\Cron\Cron_Abstract` -> Use `\Lipe\Lib\Cron\Runner`
-6. `\Lipe\Lib\Query\Args_Abstract` => Use `\Lipe\Lib\Query\Args_Trait`
-7. `\Lipe\Lib\Query\Clause\Clause_Abstract` -> Use `\Lipe\Lib\Query\Clause\Clause_Trait`
+6. `\Lipe\Lib\Query\Args_Abstract` => Use `\Lipe\Lib\Args\Args`
+7. `\Lipe\Lib\Query\Clause\Clause_Abstract` -> Use `\Lipe\Lib\Args\Clause`
 8. `\Lipe\Lib\Meta\Translate_Abstract` -> Use `\Lipe\Lib\Meta\Translate_Abstract`
 9. `\Lipe\Lib\Query\Update_Post` -> Use `\Lipe\Lib\Post_Type\Wp_Insert_Post`
 10. `\Lipe\Lib\Query\Args` -> Use `\Lipe\Lib\Query\Query_Args`
