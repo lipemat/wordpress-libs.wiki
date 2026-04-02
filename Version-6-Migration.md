@@ -13,3 +13,9 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 5. `Event_Callbacks` class has been moved to `Field\Event_Callbacks`.
 6. `BoxType` trait has been moved to `Box\BoxType`.
 7. `Display` trait has been moved to `Field\Display`.
+
+## Theme Common Classes
+1. All deprecated Handle class constants have been removed.
+2. The `Resources::unpkg_integrity` method has been removed.
+3. The `Resources::use_cdn_for_resources` method has been removed.
+4. `ResourceHandles` interface now requires a `get_manifest` method.
