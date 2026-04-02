@@ -2,6 +2,13 @@ Version 6 is a major release with many breaking changes. This guide to show you 
 
 > It is strongly recommended to use PHPStan to detect type inconsistencies as version 5 introduces a large number of strict types.
 
+## Getting Started
+The majority of changes have called out using `_deprecated` functions and phpdocs in version 5.10.0 of the library. It is recommended to follow this procedure before updating to version 6.
+1. Update to version 5.10.*
+2. Enable `WP_DEBUG`.
+3. Return `true` on the `deprecated_class_trigger_error` filter (_if applicable_).
+4. Run through your normal unit/regression testing and follow any prompts from the `_deprecated` system.
+
 ## PHP Version Change
 PHP 8.4 is now the minimum supported version. This was done to support async visibility in class properties and therefore cleanup a lot of associative array spaghetti. 
 
