@@ -1,6 +1,6 @@
 Version 6 is a major release with many breaking changes. This guide to show you how to migrate your project from version 5 to version 6.
 
-> It is strongly recommended to use PHPStan to detect type inconsistencies as version 5 introduces a large number of strict types.
+> It is strongly recommended to use PHPStan to detect changes.
 
 ## Getting Started
 The majority of changes have called out using `_deprecated` functions and phpdocs in version 5.10.0 of the library. It is recommended to follow this procedure before updating to version 6.
