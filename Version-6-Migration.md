@@ -37,3 +37,7 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 1. `\Lipe\Lib\Post_Type\Custom_Post_Type` is now `\Lipe\Lib\Post_Type\Post_Type`
 2. `\Lipe\Lib\Post_Type\Custom_Post_Type\Register_Post_Type` is now `\Lipe\Lib\Post_Type\Register_Post_Type`
 
+## Killed Methods
+1. `\Lipe\Lib\Util\Arrays::find_index` use native PHP `array_find_key`.
+2. `\Lipe\Lib\Util\Arrays::find` use native PHP `array_find`.
+
