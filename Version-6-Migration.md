@@ -10,7 +10,7 @@ The majority of changes have called out using `_deprecated` functions and phpdoc
 4. Run through your normal unit/regression testing and follow any prompts from the `_deprecated` system.
 
 ## WordPress Version Change
-6.6.0 is now the minimum support version of WordPress core.
+6.6.0 is now the minimum supported version of WordPress core.
 
 ## PHP Version Change
 PHP 8.4 is now the minimum supported version. This was done to support async visibility in class properties and therefore cleanup a lot of associative array spaghetti. 
