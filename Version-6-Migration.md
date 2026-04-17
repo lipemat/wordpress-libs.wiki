@@ -23,7 +23,7 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 5. `Event_Callbacks` class has been moved to `Field\Event_Callbacks`.
 6. `BoxType` trait has been moved to `Box\BoxType`.
 7. `Display` trait has been moved to `Field\Display`.
-8. Some `callable` have been changed to `\Clousure` migrate existing usage via first class callables.
+8. All `callable` have been changed to `\Closure`. migrate existing usage via first class callable.
 
 ## Theme Common Classes
 1. All deprecated Handle class constants have been removed.
