@@ -30,3 +30,8 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 2. The `Resources::unpkg_integrity` method has been removed.
 3. The `Resources::use_cdn_for_resources` method has been removed.
 4. `ResourceHandles` interface now requires a `get_manifest` method.
+
+## Moved Classes
+1. `\Lipe\Lib\Post_Type\Custom_Post_Type` is now `\Lipe\Lib\Post_Type\Post_Type`
+2. `\Lipe\Lib\Post_Type\Custom_Post_Type\Register_Post_Type` is now `\Lipe\Lib\Post_Type\Register_Post_Type`
+
