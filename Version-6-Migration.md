@@ -31,6 +31,7 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 3. The `Resources::use_cdn_for_resources` method has been removed.
 4. `ResourceHandles` interface now requires a `get_manifest` method.
 5. The `CSS_ENUM_HANDLE` constant has been removed from `Common`. Use `CSS_ENUMS` and define a proper `dist_path` for `SCRIPT_DEBUG` true and false.
+6. The `Enqueue::get_manifest` method has been removed in favor of using the `get_manifest` method on the `ResourceHandles.`
 
 ## Moved Classes
 1. `\Lipe\Lib\Post_Type\Custom_Post_Type` is now `\Lipe\Lib\Post_Type\Post_Type`
