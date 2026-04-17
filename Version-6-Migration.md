@@ -24,6 +24,7 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 6. `BoxType` trait has been moved to `Box\BoxType`.
 7. `Display` trait has been moved to `Field\Display`.
 8. All `callable` have been changed to `\Closure`. migrate existing usage via first class callable.
+9. Removed `\Lipe\Lib\CMB2\Variation\Taxonomy::store_user_terms_in_meta` in favor of `\Lipe\Lib\CMB2\Variation\Taxonomy::store_terms_in_meta`
 
 ## Theme Common Classes
 1. All deprecated Handle class constants have been removed.
