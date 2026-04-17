@@ -33,6 +33,10 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 5. The `CSS_ENUM_HANDLE` constant has been removed from `Common`. Use `CSS_ENUMS` and define a proper `dist_path` for `SCRIPT_DEBUG` true and false.
 6. The `Enqueue::get_manifest` method has been removed in favor of using the `get_manifest` method on the `ResourceHandles.`
 
+## Logger
+1. Killed 'WithContext` interface in favor of combining with `Handle.
+2. `Handle` interface now requires `provide_context` method.
+
 ## Moved Classes
 1. `\Lipe\Lib\Post_Type\Custom_Post_Type` is now `\Lipe\Lib\Post_Type\Post_Type`
 2. `\Lipe\Lib\Post_Type\Custom_Post_Type\Register_Post_Type` is now `\Lipe\Lib\Post_Type\Register_Post_Type`
@@ -40,4 +44,5 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 ## Killed Methods
 1. `\Lipe\Lib\Util\Arrays::find_index` use native PHP `array_find_key`.
 2. `\Lipe\Lib\Util\Arrays::find` use native PHP `array_find`.
+
 
