@@ -46,4 +46,6 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 1. `\Lipe\Lib\Util\Arrays::find_index` use native PHP `array_find_key`.
 2. `\Lipe\Lib\Util\Arrays::find` use native PHP `array_find`.
 
+## PHPStan Template
+1. The `\Lipe\Lib\Container\Factory` no longer uses a PHPStan template as version 4.5.0 of phpstan automatically detects. To avoid PHPStan warnings, remove an `@use` statements.
 
