@@ -34,6 +34,62 @@ PHP 8.4 is now the minimum supported version. This was done to support async vis
 5. The `CSS_ENUM_HANDLE` constant has been removed from `Common`. Use `CSS_ENUMS` and define a proper `dist_path` for `SCRIPT_DEBUG` true and false.
 6. The `Enqueue::get_manifest` method has been removed in favor of using the `get_manifest` method on the `ResourceHandles.`
 
+### CSS_Modules enum
+- The `CSS_ENUM_HANDLE` constant has been removed
+- CSS_ENUM is now implemented as a **handle case** in the `ResourceHandles` enum (not a constant reference)
+
+#### Why This Matters
+- The theme build process (`yarn dist`) generates `module-enums.php` containing a PHP enum of CSS class names
+- During bootstrap (PHPUnit, WordPress init), the ResourceHandles loader uses the `file()` and `dist_path()` methods to locate and require this generated PHP file
+- Without proper `dist_path()` branching on SCRIPT_DEBUG, the loader cannot find the correct CSS enum file in production vs. development
+
+#### Migration Steps Required
+
+##### 1. Add CSS_ENUM Case to ResourceHandles
+```php
+enum ResourceHandles implements \Lipe\Lib\Resource\ResourceHandles {
+    case CSS_ENUM = Common::CSS_ENUMS;  // New case for v6
+    // ... other cases
+}
+```
+
+##### 2. Update boilerplate() Method
+Ensure CSS_ENUM is included in the BOILER_PCSS array:
+```php
+private function boilerplate(): string {
+    return match ( $this ) {
+        // ... other cases
+        self::CSS_ENUM => BOILER_PCSS,
+        // ... more cases
+    };
+}
+```
+See `Starting Point` repository's `Handles.php` for a complete implementation example.
+
+##### 3. Add file() Method Case
+Handle both dev and production CSS enum files:
+```php
+private function file(): string {
+    return match ( $this ) {
+        // ... other cases
+        self::CSS_ENUM => SCRIPT_DEBUG ? 'module-enums.php' : 'module-enums.min.inc',
+        // ... more cases
+    };
+}
+```
+
+##### 4. Update dist_path() Method
+CSS_ENUM requires different paths for dev and production:
+```php
+private function dist_path(): string {
+    return match ( $this ) {
+        // ... other cases
+        self::CSS_ENUM => SCRIPT_DEBUG ? 'css/' : 'css/dist/',
+        // ... more cases
+    };
+}
+```
+
 ## Logger
 1. Killed 'WithContext` interface in favor of combining with `Handle.
 2. `Handle` interface now requires `provide_context` method.
