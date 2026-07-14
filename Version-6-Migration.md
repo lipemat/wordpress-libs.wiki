@@ -15,8 +15,8 @@ The majority of changes have called out using `_deprecated` functions and phpdoc
 ## PHP Version Change
 PHP 8.4 is now the minimum supported version. This was done to support async visibility in class properties and therefore cleanup a lot of associative array spaghetti. 
 
-## CMB2 Field Registering
-1. All properties have been made protected in favor of using the methods with the same name as the properties.
+## CMB2 Field Registering - Meta and Settings Classes
+1. All previously public properties have been made protected in favor of using the methods with the same name as the properties.
 2. Some of the `Registered` barely used methods have been removed. Unlikely to affect you.
 3. `Default_Callback` class has been moved to `Field\Default_Callback`
 4. `Field_Type` class has been moved to `Field\Field_Type`.
